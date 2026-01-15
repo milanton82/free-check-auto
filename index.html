@@ -3,1160 +3,691 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Проверка авто по ВИН коду бесплатно - АвтоПроверка</title>
+    <title>Проверить авто бесплатно - Проверка авто по VIN</title>
     <style>
-        :root {
-  /* Primitive Color Tokens */
-  --color-white: rgba(255, 255, 255, 1);
-  --color-black: rgba(0, 0, 0, 1);
-  --color-cream-50: rgba(252, 252, 249, 1);
-  --color-cream-100: rgba(255, 255, 253, 1);
-  --color-gray-200: rgba(245, 245, 245, 1);
-  --color-gray-300: rgba(167, 169, 169, 1);
-  --color-gray-400: rgba(119, 124, 124, 1);
-  --color-slate-500: rgba(98, 108, 113, 1);
-  --color-brown-600: rgba(94, 82, 64, 1);
-  --color-charcoal-700: rgba(31, 33, 33, 1);
-  --color-charcoal-800: rgba(38, 40, 40, 1);
-  --color-slate-900: rgba(19, 52, 59, 1);
-  --color-teal-300: rgba(50, 184, 198, 1);
-  --color-teal-400: rgba(45, 166, 178, 1);
-  --color-teal-500: rgba(33, 128, 141, 1);
-  --color-teal-600: rgba(29, 116, 128, 1);
-  --color-teal-700: rgba(26, 104, 115, 1);
-  --color-teal-800: rgba(41, 150, 161, 1);
-  --color-red-400: rgba(255, 84, 89, 1);
-  --color-red-500: rgba(192, 21, 47, 1);
-  --color-orange-400: rgba(230, 129, 97, 1);
-  --color-orange-500: rgba(168, 75, 47, 1);
-
-  /* RGB versions for opacity control */
-  --color-brown-600-rgb: 94, 82, 64;
-  --color-teal-500-rgb: 33, 128, 141;
-  --color-slate-900-rgb: 19, 52, 59;
-  --color-slate-500-rgb: 98, 108, 113;
-  --color-red-500-rgb: 192, 21, 47;
-  --color-red-400-rgb: 255, 84, 89;
-  --color-orange-500-rgb: 168, 75, 47;
-  --color-orange-400-rgb: 230, 129, 97;
-
-  /* Background color tokens (Light Mode) */
-  --color-bg-1: rgba(59, 130, 246, 0.08);
-  --color-bg-2: rgba(245, 158, 11, 0.08);
-  --color-bg-3: rgba(34, 197, 94, 0.08);
-  --color-bg-4: rgba(239, 68, 68, 0.08);
-  --color-bg-5: rgba(147, 51, 234, 0.08);
-  --color-bg-6: rgba(249, 115, 22, 0.08);
-  --color-bg-7: rgba(236, 72, 153, 0.08);
-  --color-bg-8: rgba(6, 182, 212, 0.08);
-
-  /* Semantic Color Tokens (Light Mode) */
-  --color-background: var(--color-cream-50);
-  --color-surface: var(--color-cream-100);
-  --color-text: var(--color-slate-900);
-  --color-text-secondary: var(--color-slate-500);
-  --color-primary: var(--color-teal-500);
-  --color-primary-hover: var(--color-teal-600);
-  --color-primary-active: var(--color-teal-700);
-  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
-  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
-  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
-  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
-  --color-btn-primary-text: var(--color-cream-50);
-  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
-  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
-  --color-error: var(--color-red-500);
-  --color-success: var(--color-teal-500);
-  --color-warning: var(--color-orange-500);
-  --color-info: var(--color-slate-500);
-  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
-  --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
-
-  /* Custom colors for this app */
-  --color-green: #22C55E;
-  --color-green-light: #DCFCE7;
-  --color-coral: #FF7A59;
-  --color-coral-hover: #FF6342;
-  --color-red-light: #FEE2E2;
-  --color-red-badge: #EF4444;
-
-  /* Typography */
-  --font-family-base: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-size-xs: 11px;
-  --font-size-sm: 12px;
-  --font-size-base: 14px;
-  --font-size-md: 14px;
-  --font-size-lg: 16px;
-  --font-size-xl: 18px;
-  --font-size-2xl: 20px;
-  --font-size-3xl: 24px;
-  --font-size-4xl: 30px;
-  --font-weight-normal: 400;
-  --font-weight-medium: 500;
-  --font-weight-semibold: 550;
-  --font-weight-bold: 600;
-  --line-height-tight: 1.2;
-  --line-height-normal: 1.5;
-  --letter-spacing-tight: -0.01em;
-
-  /* Spacing */
-  --space-0: 0;
-  --space-1: 1px;
-  --space-2: 2px;
-  --space-4: 4px;
-  --space-6: 6px;
-  --space-8: 8px;
-  --space-10: 10px;
-  --space-12: 12px;
-  --space-16: 16px;
-  --space-20: 20px;
-  --space-24: 24px;
-  --space-32: 32px;
-
-  /* Border Radius */
-  --radius-sm: 6px;
-  --radius-base: 8px;
-  --radius-md: 10px;
-  --radius-lg: 12px;
-  --radius-full: 9999px;
-
-  /* Shadows */
-  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.02);
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
-  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
-  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
-  --shadow-modal: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-
-  /* Animation */
-  --duration-fast: 150ms;
-  --duration-normal: 250ms;
-  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: var(--font-family-base);
-    background-color: var(--color-background);
-    color: var(--color-text);
-    line-height: var(--line-height-normal);
-    -webkit-font-smoothing: antialiased;
-}
-
-/* Header */
-.header {
-    background: var(--color-surface);
-    border-bottom: 1px solid var(--color-border);
-    padding: var(--space-16) 0;
-}
-
-.header-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 var(--space-24);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-size: var(--font-size-xl);
-    font-weight: var(--font-weight-bold);
-    color: var(--color-primary);
-}
-
-.auth-btn {
-    padding: var(--space-8) var(--space-20);
-    border: 1px solid var(--color-border);
-    background: transparent;
-    color: var(--color-text);
-    border-radius: var(--radius-base);
-    font-size: var(--font-size-base);
-    font-weight: var(--font-weight-medium);
-    cursor: pointer;
-    transition: all var(--duration-normal) var(--ease-standard);
-}
-
-.auth-btn:hover {
-    background: var(--color-secondary);
-}
-
-/* Hero Section */
-.hero {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 60px var(--space-24) 40px;
-    text-align: center;
-}
-
-.hero h1 {
-    font-size: 36px;
-    font-weight: var(--font-weight-bold);
-    margin-bottom: var(--space-16);
-    color: var(--color-text);
-    letter-spacing: var(--letter-spacing-tight);
-}
-
-.hero p {
-    font-size: var(--font-size-lg);
-    color: var(--color-text-secondary);
-    margin-bottom: 40px;
-    max-width: 600px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.vin-form {
-    max-width: 600px;
-    margin: 0 auto;
-    display: flex;
-    gap: var(--space-12);
-}
-
-.vin-input {
-    flex: 1;
-    padding: var(--space-16);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    font-size: var(--font-size-lg);
-    background: var(--color-surface);
-    color: var(--color-text);
-    transition: border-color var(--duration-fast) var(--ease-standard);
-}
-
-.vin-input:focus {
-    outline: none;
-    border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px var(--color-focus-ring);
-}
-
-.vin-input::placeholder {
-    color: var(--color-text-secondary);
-}
-
-.check-btn {
-    padding: var(--space-16) var(--space-32);
-    background: var(--color-coral);
-    color: white;
-    border: none;
-    border-radius: var(--radius-md);
-    font-size: var(--font-size-lg);
-    font-weight: var(--font-weight-semibold);
-    cursor: pointer;
-    transition: background var(--duration-normal) var(--ease-standard);
-}
-
-.check-btn:hover {
-    background: var(--color-coral-hover);
-}
-
-/* Report Section */
-.report-section {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 40px var(--space-24);
-}
-
-.report-title {
-    font-size: var(--font-size-3xl);
-    font-weight: var(--font-weight-bold);
-    margin-bottom: var(--space-32);
-    color: var(--color-text);
-}
-
-.accordion {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-16);
-}
-
-.accordion-item {
-    background: var(--color-surface);
-    border: 1px solid var(--color-card-border);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-sm);
-    transition: box-shadow var(--duration-normal) var(--ease-standard);
-}
-
-.accordion-item:hover {
-    box-shadow: var(--shadow-md);
-}
-
-.accordion-header {
-    padding: var(--space-20) var(--space-24);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    cursor: pointer;
-    user-select: none;
-}
-
-.accordion-header.locked {
-    cursor: default;
-}
-
-.accordion-left {
-    display: flex;
-    align-items: center;
-    gap: var(--space-16);
-    flex: 1;
-}
-
-.accordion-title {
-    font-size: var(--font-size-lg);
-    font-weight: var(--font-weight-semibold);
-    color: var(--color-text);
-}
-
-.badge {
-    padding: var(--space-4) var(--space-12);
-    border-radius: var(--radius-full);
-    font-size: var(--font-size-sm);
-    font-weight: var(--font-weight-medium);
-    white-space: nowrap;
-}
-
-.badge-success {
-    background: var(--color-green-light);
-    color: var(--color-green);
-}
-
-.badge-danger {
-    background: var(--color-red-light);
-    color: var(--color-red-badge);
-}
-
-.accordion-right {
-    display: flex;
-    align-items: center;
-    gap: var(--space-12);
-}
-
-.lock-hint {
-    font-size: var(--font-size-sm);
-    color: var(--color-text-secondary);
-}
-
-.unlock-btn {
-    padding: var(--space-6) var(--space-16);
-    background: var(--color-coral);
-    color: white;
-    border: none;
-    border-radius: var(--radius-base);
-    font-size: var(--font-size-sm);
-    font-weight: var(--font-weight-medium);
-    cursor: pointer;
-    transition: background var(--duration-normal) var(--ease-standard);
-}
-
-.unlock-btn:hover {
-    background: var(--color-coral-hover);
-}
-
-.chevron {
-    width: 20px;
-    height: 20px;
-    transition: transform var(--duration-normal) var(--ease-standard);
-}
-
-.chevron.rotated {
-    transform: rotate(180deg);
-}
-
-.lock-icon {
-    width: 20px;
-    height: 20px;
-    color: var(--color-text-secondary);
-}
-
-.accordion-content {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height var(--duration-normal) var(--ease-standard);
-}
-
-.accordion-content.expanded {
-    max-height: 1000px;
-}
-
-.accordion-body {
-    padding: 0 var(--space-24) var(--space-24) var(--space-24);
-    border-top: 1px solid var(--color-card-border-inner);
-}
-
-.info-table {
-    width: 100%;
-    margin-top: var(--space-16);
-}
-
-.info-row {
-    display: flex;
-    padding: var(--space-12) 0;
-    border-bottom: 1px solid var(--color-card-border-inner);
-}
-
-.info-row:last-child {
-    border-bottom: none;
-}
-
-.info-label {
-    flex: 0 0 200px;
-    font-weight: var(--font-weight-medium);
-    color: var(--color-text-secondary);
-    font-size: var(--font-size-base);
-}
-
-.info-value {
-    flex: 1;
-    color: var(--color-text);
-    font-size: var(--font-size-base);
-}
-
-.accident-card {
-    background: var(--color-bg-1);
-    border: 1px solid var(--color-card-border-inner);
-    border-radius: var(--radius-base);
-    padding: var(--space-16);
-    margin-top: var(--space-16);
-}
-
-.accident-card h4 {
-    font-size: var(--font-size-base);
-    font-weight: var(--font-weight-semibold);
-    margin-bottom: var(--space-12);
-}
-
-/* Modal */
-.modal-overlay {
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: rgba(0, 0, 0, 0.5);
-    z-index: 1000;
-    align-items: center;
-    justify-content: center;
-}
-
-.modal-overlay.active {
-    display: flex;
-}
-
-.modal {
-    background: var(--color-surface);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-modal);
-    width: 90%;
-    max-width: 450px;
-    position: relative;
-}
-
-.modal-header {
-    padding: var(--space-24);
-    border-bottom: 1px solid var(--color-border);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.modal-title {
-    font-size: var(--font-size-xl);
-    font-weight: var(--font-weight-semibold);
-}
-
-.modal-close {
-    width: 32px;
-    height: 32px;
-    border: none;
-    background: transparent;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: var(--radius-base);
-    transition: background var(--duration-fast) var(--ease-standard);
-}
-
-.modal-close:hover {
-    background: var(--color-secondary);
-}
-
-.modal-body {
-    padding: var(--space-24);
-}
-
-.form-group {
-    margin-bottom: var(--space-16);
-}
-
-.form-label {
-    display: block;
-    font-size: var(--font-size-sm);
-    font-weight: var(--font-weight-medium);
-    margin-bottom: var(--space-8);
-    color: var(--color-text);
-}
-
-.form-input {
-    width: 100%;
-    padding: var(--space-12);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-base);
-    font-size: var(--font-size-base);
-    background: var(--color-surface);
-    color: var(--color-text);
-    transition: border-color var(--duration-fast) var(--ease-standard);
-}
-
-.form-input:focus {
-    outline: none;
-    border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px var(--color-focus-ring);
-}
-
-.modal-footer {
-    padding: var(--space-24);
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-12);
-}
-
-.btn-primary {
-    width: 100%;
-    padding: var(--space-12);
-    background: var(--color-primary);
-    color: var(--color-btn-primary-text);
-    border: none;
-    border-radius: var(--radius-base);
-    font-size: var(--font-size-base);
-    font-weight: var(--font-weight-semibold);
-    cursor: pointer;
-    transition: background var(--duration-normal) var(--ease-standard);
-}
-
-.btn-primary:hover {
-    background: var(--color-primary-hover);
-}
-
-.register-link {
-    text-align: center;
-    font-size: var(--font-size-sm);
-    color: var(--color-text-secondary);
-}
-
-.register-link a {
-    color: var(--color-primary);
-    text-decoration: none;
-    font-weight: var(--font-weight-medium);
-}
-
-.register-link a:hover {
-    text-decoration: underline;
-}
-
-/* Warning Alert */
-.warning-alert {
-    background: var(--color-red-light);
-    border: 2px solid var(--color-red-badge);
-    border-radius: var(--radius-lg);
-    padding: var(--space-20) var(--space-24);
-    margin-bottom: var(--space-24);
-    display: flex;
-    align-items: center;
-    gap: var(--space-16);
-    box-shadow: var(--shadow-md);
-}
-
-.warning-icon {
-    font-size: 32px;
-    line-height: 1;
-}
-
-.warning-text {
-    font-size: var(--font-size-lg);
-    font-weight: var(--font-weight-bold);
-    color: var(--color-text);
-}
-
-/* Footer */
-.footer {
-    background: var(--color-surface);
-    border-top: 1px solid var(--color-border);
-    padding: 40px var(--space-24);
-    margin-top: 60px;
-}
-
-.footer-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    text-align: center;
-    color: var(--color-text-secondary);
-    font-size: var(--font-size-sm);
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-    .hero h1 {
-        font-size: 28px;
-    }
-    
-    .vin-form {
-        flex-direction: column;
-    }
-    
-    .accordion-header {
-        flex-wrap: wrap;
-    }
-    
-    .accordion-left {
-        flex-wrap: wrap;
-    }
-    
-    .info-row {
-        flex-direction: column;
-        gap: var(--space-4);
-    }
-    
-    .info-label {
-        flex: none;
-    }
-}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .page {
+            display: none;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        /* Первая страница */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .hero-content {
+            background: white;
+            border-radius: 20px;
+            padding: 60px 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 42px;
+            color: #2d3748;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #718096;
+            margin-bottom: 40px;
+        }
+
+        .vin-form {
+            max-width: 600px;
+            margin: 0 auto 50px;
+        }
+
+        .vin-input-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .vin-input {
+            flex: 1;
+            padding: 20px 25px;
+            font-size: 18px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            text-transform: uppercase;
+            transition: all 0.3s;
+        }
+
+        .vin-input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .btn {
+            padding: 20px 40px;
+            font-size: 18px;
+            font-weight: 600;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-width: 200px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            text-align: left;
+        }
+
+        .feature-card {
+            background: #f7fafc;
+            padding: 30px;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .feature-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 10px;
+        }
+
+        .feature-desc {
+            color: #718096;
+            font-size: 15px;
+        }
+
+        .trust-badges {
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .trust-text {
+            color: #718096;
+            margin-bottom: 20px;
+        }
+
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            border: 2px solid #e2e8f0;
+            font-weight: 600;
+            color: #4a5568;
+        }
+
+        /* Вторая страница */
+        .report-page {
+            min-height: 100vh;
+            background: #f7fafc;
+            padding: 40px 20px;
+        }
+
+        .report-header {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .report-header h2 {
+            color: #2d3748;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .vin-display {
+            color: #667eea;
+            font-size: 24px;
+            font-weight: 700;
+            font-family: 'Courier New', monospace;
+        }
+
+        .report-block {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .report-block-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .report-block-title {
+            font-size: 22px;
+            font-weight: 600;
+            color: #2d3748;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .status-ok {
+            background: #c6f6d5;
+            color: #22543d;
+        }
+
+        .status-warning {
+            background: #fed7d7;
+            color: #742a2a;
+        }
+
+        .report-content {
+            color: #4a5568;
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .spec-item {
+            padding: 15px;
+            background: #f7fafc;
+            border-radius: 10px;
+        }
+
+        .spec-label {
+            font-size: 13px;
+            color: #718096;
+            margin-bottom: 5px;
+        }
+
+        .spec-value {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2d3748;
+        }
+
+        .blurred-block {
+            position: relative;
+        }
+
+        .blurred-block .report-content {
+            filter: blur(8px);
+            user-select: none;
+            pointer-events: none;
+        }
+
+        .unlock-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            text-align: center;
+            z-index: 10;
+            min-width: 350px;
+        }
+
+        .unlock-overlay h3 {
+            margin-bottom: 15px;
+            color: #2d3748;
+        }
+
+        .unlock-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .unlock-input {
+            padding: 12px 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .unlock-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .btn-small {
+            padding: 12px 24px;
+            font-size: 14px;
+        }
+
+        .premium-banner {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .premium-banner h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .premium-features {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 25px 0;
+            flex-wrap: wrap;
+        }
+
+        .premium-feature {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .price {
+            font-size: 48px;
+            font-weight: 700;
+            margin: 20px 0;
+        }
+
+        .price-old {
+            text-decoration: line-through;
+            opacity: 0.7;
+            font-size: 24px;
+        }
+
+        .btn-buy {
+            background: white;
+            color: #667eea;
+            font-size: 20px;
+            padding: 20px 50px;
+            margin-top: 20px;
+        }
+
+        .btn-buy:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            .hero-content {
+                padding: 40px 20px;
+            }
+
+            .vin-input-group {
+                flex-direction: column;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .unlock-overlay {
+                min-width: 280px;
+                padding: 20px;
+            }
+        }
+
+        .hidden {
+            display: none;
+        }
     </style>
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
-        <div class="header-container">
-            <div class="logo">АвтоПроверка</div>
-            <button class="auth-btn" onclick="openAuthModal()">Вход</button>
-        </div>
-    </header>
+    <!-- Первая страница -->
+    <div id="page1" class="page active">
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Проверить авто бесплатно</h1>
+                    <p class="subtitle">Узнайте историю автомобиля за 30 секунд по VIN или госномеру</p>
+                    
+                    <form class="vin-form" onsubmit="checkVin(event)">
+                        <div class="vin-input-group">
+                            <input 
+                                type="text" 
+                                id="vinInput" 
+                                class="vin-input" 
+                                placeholder="Введите VIN или госномер"
+                                maxlength="17"
+                                required
+                            >
+                            <button type="submit" class="btn btn-primary">
+                                Проверить
+                            </button>
+                        </div>
+                        <p style="color: #718096; font-size: 14px;">Например: XTA219000Y0123456</p>
+                    </form>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <h1>Проверка авто по ВИН коду бесплатно</h1>
-        <p>Получите полную информацию об истории автомобиля: регистрация, ДТП, ограничения, розыск и пробеги</p>
-        <div class="vin-form">
-            <input type="text" class="vin-input" id="vinInput" placeholder="Введите VIN автомобиля" maxlength="17" value="XTA217030901913359">
-            <button class="check-btn" onclick="checkVIN()">Проверить</button>
-        </div>
-    </section>
+                    <div class="features">
+                        <div class="feature-card">
+                            <div class="feature-icon">🔧</div>
+                            <div class="feature-title">Технические характеристики</div>
+                            <div class="feature-desc">Марка, модель, год выпуска, объем двигателя, мощность, тип кузова</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🚗</div>
+                            <div class="feature-title">Участие в ДТП</div>
+                            <div class="feature-desc">Проверка по базам ГИБДД на предмет участия в дорожно-транспортных происшествиях</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🔍</div>
+                            <div class="feature-title">Сведения о розыске</div>
+                            <div class="feature-desc">Проверка автомобиля в базе разыскиваемых транспортных средств</div>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">⚠️</div>
+                            <div class="feature-title">Ограничения ГИБДД</div>
+                            <div class="feature-desc">Наличие запретов на регистрационные действия и других ограничений</div>
+                        </div>
+                    </div>
 
-    <!-- Report Section -->
-    <section class="report-section" id="reportSection">
-        <h2 class="report-title">Результаты проверки для VIN <span id="vinDisplay">XTA217030901913359</span></h2>
-        
-        <!-- Warning Alert for Unregistered Vehicles -->
-        <div class="warning-alert" id="warningAlert" style="display: none;">
-            <div class="warning-icon">⚠️</div>
-            <div class="warning-text">ТС не зарегистрировано в РФ</div>
-        </div>
-        
-        <div class="accordion" id="accordionContainer">
-            <!-- Block 0: Technical Specifications -->
-            <div class="accordion-item">
-                <div class="accordion-header" onclick="toggleAccordion(0)">
-                    <div class="accordion-left">
-                        <div class="accordion-title">Технические характеристики</div>
-                        <span class="badge badge-success">ОТЧЕТ ГОТОВ</span>
-                    </div>
-                    <div class="accordion-right">
-                        <svg class="chevron" id="chevron-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                        </svg>
-                    </div>
-                </div>
-                <div class="accordion-content" id="content-0">
-                    <div class="accordion-body">
-                        <div class="info-table">
-                            <div class="info-row">
-                                <div class="info-label">Марка</div>
-                                <div class="info-value" id="tech-brand">Lada</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Модель</div>
-                                <div class="info-value" id="tech-model">Vesta</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Год выпуска</div>
-                                <div class="info-value" id="tech-year">2019</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Цвет</div>
-                                <div class="info-value" id="tech-color">Серебристый</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Объем двигателя</div>
-                                <div class="info-value" id="tech-engine">1.6л</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Мощность</div>
-                                <div class="info-value" id="tech-power">110 л.с.</div>
-                            </div>
+                    <div class="trust-badges">
+                        <p class="trust-text">Данные из официальных источников</p>
+                        <div class="badges">
+                            <div class="badge">🛡️ ГИБДД</div>
+                            <div class="badge">📋 ЕАИСТО</div>
+                            <div class="badge">🏛️ ФНС</div>
+                            <div class="badge">🔒 Безопасно</div>
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <!-- Block 1: Registration Periods -->
-            <div class="accordion-item">
-                <div class="accordion-header" onclick="toggleAccordion(1)">
-                    <div class="accordion-left">
-                        <div class="accordion-title">Сведения о периодах регистрации</div>
-                        <span class="badge badge-success">ОТЧЕТ ГОТОВ</span>
-                    </div>
-                    <div class="accordion-right">
-                        <svg class="chevron" id="chevron-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                        </svg>
-                    </div>
-                </div>
-                <div class="accordion-content" id="content-1">
-                    <div class="accordion-body">
-                        <div class="info-table">
-                            <div class="info-row">
-                                <div class="info-label">Период 1</div>
-                                <div class="info-value">15.03.2019 - 22.08.2021 (Физическое лицо)</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Период 2</div>
-                                <div class="info-value">22.08.2021 - настоящее время (Физическое лицо)</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Block 2: Accidents -->
-            <div class="accordion-item">
-                <div class="accordion-header locked">
-                    <div class="accordion-left">
-                        <div class="accordion-title">Сведения о ДТП</div>
-                        <span class="badge badge-danger">1 ДТП</span>
-                    </div>
-                    <div class="accordion-right">
-                        <span class="lock-hint">Доступно после регистрации</span>
-                        <button class="unlock-btn" onclick="openAuthModal()">Проверить</button>
-                        <svg class="lock-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                        </svg>
-                    </div>
-                </div>
-                <div class="accordion-content" id="content-2">
-                    <div class="accordion-body">
-                        <div class="accident-card">
-                            <h4>ДТП от 12.05.2020</h4>
-                            <div class="info-table">
-                                <div class="info-row">
-                                    <div class="info-label">Дата</div>
-                                    <div class="info-value">12.05.2020</div>
-                                </div>
-                                <div class="info-row">
-                                    <div class="info-label">Регион</div>
-                                    <div class="info-value">Московская область</div>
-                                </div>
-                                <div class="info-row">
-                                    <div class="info-label">Тип повреждений</div>
-                                    <div class="info-value">Среднее</div>
-                                </div>
-                                <div class="info-row">
-                                    <div class="info-label">Описание</div>
-                                    <div class="info-value">Столкновение с препятствием</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Block 3: Wanted Status (Locked) -->
-            <div class="accordion-item">
-                <div class="accordion-header locked">
-                    <div class="accordion-left">
-                        <div class="accordion-title">Сведения о розыске</div>
-                    </div>
-                    <div class="accordion-right">
-                        <span class="lock-hint">Доступно после регистрации</span>
-                        <button class="unlock-btn" onclick="openAuthModal()">Проверить</button>
-                        <svg class="lock-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                        </svg>
-                    </div>
-                </div>
-                <div class="accordion-content" id="content-3">
-                    <div class="accordion-body">
-                        <div class="info-table">
-                            <div class="info-row">
-                                <div class="info-label">Статус</div>
-                                <div class="info-value">Не находится в розыске</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Дата проверки</div>
-                                <div class="info-value">10.11.2025</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Block 4: Restrictions (Locked) -->
-            <div class="accordion-item">
-                <div class="accordion-header locked">
-                    <div class="accordion-left">
-                        <div class="accordion-title">Сведения об ограничениях</div>
-                    </div>
-                    <div class="accordion-right">
-                        <span class="lock-hint">Доступно после регистрации</span>
-                        <button class="unlock-btn" onclick="openAuthModal()">Проверить</button>
-                        <svg class="lock-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                        </svg>
-                    </div>
-                </div>
-                <div class="accordion-content" id="content-4">
-                    <div class="accordion-body">
-                        <div class="info-table">
-                            <div class="info-row">
-                                <div class="info-label">Количество ограничений</div>
-                                <div class="info-value">0</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Статус</div>
-                                <div class="info-value">Ограничений не обнаружено</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Block 5: Mileage (Locked) -->
-            <div class="accordion-item">
-                <div class="accordion-header locked">
-                    <div class="accordion-left">
-                        <div class="accordion-title">Сведения о пробегах</div>
-                    </div>
-                    <div class="accordion-right">
-                        <span class="lock-hint">Доступно после регистрации</span>
-                        <button class="unlock-btn" onclick="openAuthModal()">Проверить</button>
-                        <svg class="lock-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                        </svg>
-                    </div>
-                </div>
-                <div class="accordion-content" id="content-5">
-                    <div class="accordion-body">
-                        <div class="info-table">
-                            <div class="info-row">
-                                <div class="info-label">Последний пробег</div>
-                                <div class="info-value">145 230 км</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Дата фиксации</div>
-                                <div class="info-value">15.09.2025</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Скрутка пробега</div>
-                                <div class="info-value">Признаков скрутки пробега не обнаружено</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Block 6: Pledges (Locked) -->
-            <div class="accordion-item">
-                <div class="accordion-header locked">
-                    <div class="accordion-left">
-                        <div class="accordion-title">Залоги</div>
-                    </div>
-                    <div class="accordion-right">
-                        <span class="lock-hint">Доступно после регистрации</span>
-                        <button class="unlock-btn" onclick="openAuthModal()">Проверить</button>
-                        <svg class="lock-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                        </svg>
-                    </div>
-                </div>
-                <div class="accordion-content" id="content-6">
-                    <div class="accordion-body">
-                        <div class="info-table">
-                            <div class="info-row">
-                                <div class="info-label">Статус</div>
-                                <div class="info-value">Нет залогов</div>
-                            </div>
-                            <div class="info-row">
-                                <div class="info-label">Дата проверки</div>
-                                <div class="info-value">10.11.2025</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Authentication Modal -->
-    <div class="modal-overlay" id="authModal" onclick="closeModalOnOverlay(event)">
-        <div class="modal">
-            <div class="modal-header">
-                <h3 class="modal-title">Вход в систему</h3>
-                <button class="modal-close" onclick="closeAuthModal()">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-                    </svg>
-                </button>
-            </div>
-            <div class="modal-body">
-                <form onsubmit="handleLogin(event)">
-                    <div class="form-group">
-                        <label class="form-label" for="email">Email или телефон</label>
-                        <input type="text" id="email" class="form-input" placeholder="Введите email или телефон" required>
-                    </div>
-                    <div class="form-group">
-                        <label class="form-label" for="password">Пароль</label>
-                        <input type="password" id="password" class="form-input" placeholder="Введите пароль" required>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="submit" class="btn-primary">Войти</button>
-                        <div class="register-link">
-                            Нет аккаунта? <a href="#" onclick="event.preventDefault(); alert('Форма регистрации в разработке');">Зарегистрироваться</a>
-                        </div>
-                    </div>
-                </form>
             </div>
         </div>
     </div>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-container">
-            <p>&copy; 2025 АвтоПроверка. Все права защищены.</p>
-            <p>Сервис проверки автомобилей по VIN-коду</p>
+    <!-- Вторая страница -->
+    <div id="page2" class="page">
+        <div class="report-page">
+            <div class="container">
+                <div class="report-header">
+                    <h2>Отчет о проверке автомобиля</h2>
+                    <div class="vin-display" id="vinDisplay"></div>
+                </div>
+
+                <!-- Блок 1: Технические характеристики (открыт) -->
+                <div class="report-block">
+                    <div class="report-block-header">
+                        <div class="report-block-title">
+                            <span>🔧</span> Технические характеристики
+                        </div>
+                        <span class="status-badge status-ok">Доступно</span>
+                    </div>
+                    <div class="report-content">
+                        <div class="specs-grid">
+                            <div class="spec-item">
+                                <div class="spec-label">Марка и модель</div>
+                                <div class="spec-value">Toyota Camry</div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-label">Год выпуска</div>
+                                <div class="spec-value">2020</div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-label">Тип кузова</div>
+                                <div class="spec-value">Седан</div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-label">Объем двигателя</div>
+                                <div class="spec-value">2.5 л</div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-label">Мощность</div>
+                                <div class="spec-value">181 л.с.</div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-label">Тип двигателя</div>
+                                <div class="spec-value">Бензин</div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-label">Привод</div>
+                                <div class="spec-value">Передний</div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-label">КПП</div>
+                                <div class="spec-value">Автомат</div>
+                            </div>
+                            <div class="spec-item">
+                                <div class="spec-label">Цвет</div>
+                                <div class="spec-value">Черный</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Блок 2: ДТП (заблюрен) -->
+                <div class="report-block blurred-block" id="dtp-block">
+                    <div class="report-block-header">
+                        <div class="report-block-title">
+                            <span>🚗</span> Участие в ДТП
+                        </div>
+                        <span class="status-badge status-ok">Не обнаружено</span>
+                    </div>
+                    <div class="report-content">
+                        <p style="margin-bottom: 15px;">По данным ГИБДД за период с 2015 года:</p>
+                        <div class="spec-item">
+                            <div class="spec-label">Количество ДТП</div>
+                            <div class="spec-value">0</div>
+                        </div>
+                        <p style="margin-top: 15px; color: #22543d; font-weight: 600;">✓ Автомобиль не участвовал в ДТП по данным ГИБДД</p>
+                    </div>
+                    
+                    <div class="unlock-overlay">
+                        <h3>🔒 Требуется регистрация</h3>
+                        <p style="color: #718096; margin-bottom: 10px;">Зарегистрируйтесь, чтобы увидеть эту информацию бесплатно</p>
+                        <form class="unlock-form" onsubmit="unlockReport(event)">
+                            <input type="email" class="unlock-input" placeholder="Email" required>
+                            <input type="tel" class="unlock-input" placeholder="Телефон" required>
+                            <button type="submit" class="btn btn-primary btn-small">Получить доступ</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Блок 3: Розыск (заблюрен) -->
+                <div class="report-block blurred-block" id="wanted-block">
+                    <div class="report-block-header">
+                        <div class="report-block-title">
+                            <span>🔍</span> Сведения о розыске
+                        </div>
+                        <span class="status-badge status-ok">Не в розыске</span>
+                    </div>
+                    <div class="report-content">
+                        <p style="margin-bottom: 15px;">Проверка по базе разыскиваемых транспортных средств:</p>
+                        <div class="spec-item">
+                            <div class="spec-label">Статус</div>
+                            <div class="spec-value">Не числится в розыске</div>
+                        </div>
+                        <p style="margin-top: 15px; color: #22543d; font-weight: 600;">✓ Автомобиль не находится в розыске</p>
+                    </div>
+                    
+                    <div class="unlock-overlay">
+                        <h3>🔒 Требуется регистрация</h3>
+                        <p style="color: #718096; margin-bottom: 10px;">Зарегистрируйтесь, чтобы увидеть эту информацию бесплатно</p>
+                        <form class="unlock-form" onsubmit="unlockReport(event)">
+                            <input type="email" class="unlock-input" placeholder="Email" required>
+                            <input type="tel" class="unlock-input" placeholder="Телефон" required>
+                            <button type="submit" class="btn btn-primary btn-small">Получить доступ</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Блок 4: Ограничения ГИБДД (заблюрен) -->
+                <div class="report-block blurred-block" id="restrictions-block">
+                    <div class="report-block-header">
+                        <div class="report-block-title">
+                            <span>⚠️</span> Ограничения ГИБДД
+                        </div>
+                        <span class="status-badge status-ok">Не обнаружено</span>
+                    </div>
+                    <div class="report-content">
+                        <p style="margin-bottom: 15px;">Проверка наличия ограничений на регистрационные действия:</p>
+                        <div class="spec-item">
+                            <div class="spec-label">Ограничения</div>
+                            <div class="spec-value">Отсутствуют</div>
+                        </div>
+                        <p style="margin-top: 15px; color: #22543d; font-weight: 600;">✓ Ограничения на регистрационные действия не наложены</p>
+                    </div>
+                    
+                    <div class="unlock-overlay">
+                        <h3>🔒 Требуется регистрация</h3>
+                        <p style="color: #718096; margin-bottom: 10px;">Зарегистрируйтесь, чтобы увидеть эту информацию бесплатно</p>
+                        <form class="unlock-form" onsubmit="unlockReport(event)">
+                            <input type="email" class="unlock-input" placeholder="Email" required>
+                            <input type="tel" class="unlock-input" placeholder="Телефон" required>
+                            <button type="submit" class="btn btn-primary btn-small">Получить доступ</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Баннер покупки полного отчета -->
+                <div class="premium-banner">
+                    <h3>Получите полный отчет с детальной информацией</h3>
+                    <div class="premium-features">
+                        <div class="premium-feature">✓ История владения</div>
+                        <div class="premium-feature">✓ Таможенная история</div>
+                        <div class="premium-feature">✓ История пробегов</div>
+                        <div class="premium-feature">✓ Залоги и кредиты</div>
+                        <div class="premium-feature">✓ Работа в такси</div>
+                        <div class="premium-feature">✓ Штрафы</div>
+                        <div class="premium-feature">✓ ОСАГО</div>
+                        <div class="premium-feature">✓ ТО</div>
+                    </div>
+                    <div class="price">
+                        <span class="price-old">1990 ₽</span> 
+                        <span>499 ₽</span>
+                    </div>
+                    <button class="btn btn-buy" onclick="buyFullReport()">Купить полный отчет</button>
+                    <p style="margin-top: 15px; opacity: 0.9;">🎁 Специальная цена при первой проверке</p>
+                </div>
+            </div>
         </div>
-    </footer>
+    </div>
 
     <script>
-        // State management
-        let isAuthenticated = false;
-        let expandedItems = [false, false, false, false, false, false, false];
-        let currentVIN = 'XTA217030901913359';
-        
-        // Vehicle data for different VINs
-        const vehicleData = {
-            'XTA217030901913359': {
-                registered: true,
-                technical: {
-                    brand: 'Lada',
-                    model: 'Vesta',
-                    year: '2019',
-                    color: 'Серебристый',
-                    engine: '1.6л',
-                    power: '110 л.с.'
-                }
-            },
-            'XTA11111111111111': {
-                registered: false,
-                technical: {
-                    brand: 'Toyota',
-                    model: 'Camry',
-                    year: '2021',
-                    color: 'Черный',
-                    engine: '2.5л',
-                    power: '203 л.с.'
-                }
-            }
-        };
-
-        // Check VIN
-        function checkVIN() {
-            const vinInput = document.getElementById('vinInput');
-            const vin = vinInput.value.trim().toUpperCase();
+        function checkVin(event) {
+            event.preventDefault();
+            const vinInput = document.getElementById('vinInput').value.trim();
             
-            if (vin.length !== 17) {
-                alert('VIN-код должен содержать 17 символов');
+            if (vinInput.length < 5) {
+                alert('Введите корректный VIN номер');
                 return;
             }
+
+            // Переход на вторую страницу
+            document.getElementById('page1').classList.remove('active');
+            document.getElementById('page2').classList.add('active');
+            document.getElementById('vinDisplay').textContent = vinInput;
             
-            currentVIN = vin;
-            
-            // Update display
-            document.getElementById('vinDisplay').textContent = vin;
-            
-            // Check if VIN is registered
-            const data = vehicleData[vin];
-            
-            if (data && !data.registered) {
-                // Unregistered vehicle - show warning and only technical specs
-                showUnregisteredVehicle(data);
-            } else {
-                // Registered vehicle or default - show all blocks
-                showRegisteredVehicle(data);
-            }
-            
-            // Scroll to report
-            document.getElementById('reportSection').scrollIntoView({ behavior: 'smooth' });
-        }
-        
-        // Show unregistered vehicle view
-        function showUnregisteredVehicle(data) {
-            // Show warning alert
-            document.getElementById('warningAlert').style.display = 'flex';
-            
-            // Update technical specs
-            updateTechnicalSpecs(data.technical);
-            
-            // Hide all accordion items except technical specs (index 0)
-            const accordionItems = document.querySelectorAll('.accordion-item');
-            accordionItems.forEach((item, index) => {
-                if (index === 0) {
-                    item.style.display = 'block';
-                    // Expand technical specs
-                    if (!expandedItems[0]) {
-                        toggleAccordion(0);
-                    }
-                } else {
-                    item.style.display = 'none';
-                }
-            });
-        }
-        
-        // Show registered vehicle view
-        function showRegisteredVehicle(data) {
-            // Hide warning alert
-            document.getElementById('warningAlert').style.display = 'none';
-            
-            // Update technical specs if data exists
-            if (data && data.technical) {
-                updateTechnicalSpecs(data.technical);
-            } else {
-                // Reset to default Lada Vesta data
-                updateTechnicalSpecs({
-                    brand: 'Lada',
-                    model: 'Vesta',
-                    year: '2019',
-                    color: 'Серебристый',
-                    engine: '1.6л',
-                    power: '110 л.с.'
-                });
-            }
-            
-            // Show all accordion items
-            const accordionItems = document.querySelectorAll('.accordion-item');
-            accordionItems.forEach(item => {
-                item.style.display = 'block';
-            });
-        }
-        
-        // Update technical specifications
-        function updateTechnicalSpecs(specs) {
-            document.getElementById('tech-brand').textContent = specs.brand;
-            document.getElementById('tech-model').textContent = specs.model;
-            document.getElementById('tech-year').textContent = specs.year;
-            document.getElementById('tech-color').textContent = specs.color;
-            document.getElementById('tech-engine').textContent = specs.engine;
-            document.getElementById('tech-power').textContent = specs.power;
+            // Скролл наверх
+            window.scrollTo(0, 0);
         }
 
-        // Toggle accordion
-        function toggleAccordion(index) {
-            // Check if item is locked (items 2, 3, 4, 5, 6 are locked)
-            if (index >= 2 && !isAuthenticated) {
-                return;
-            }
-            
-            expandedItems[index] = !expandedItems[index];
-            
-            const content = document.getElementById(`content-${index}`);
-            const chevron = document.getElementById(`chevron-${index}`);
-            
-            if (expandedItems[index]) {
-                content.classList.add('expanded');
-                if (chevron) chevron.classList.add('rotated');
-            } else {
-                content.classList.remove('expanded');
-                if (chevron) chevron.classList.remove('rotated');
-            }
-        }
-
-        // Modal functions
-        function openAuthModal() {
-            document.getElementById('authModal').classList.add('active');
-        }
-
-        function closeAuthModal() {
-            document.getElementById('authModal').classList.remove('active');
-        }
-
-        function closeModalOnOverlay(event) {
-            if (event.target.id === 'authModal') {
-                closeAuthModal();
-            }
-        }
-
-        // Handle login
-        function handleLogin(event) {
+        function unlockReport(event) {
             event.preventDefault();
             
-            // Simulate authentication
-            isAuthenticated = true;
+            // Имитация регистрации
+            const email = event.target.querySelector('input[type="email"]').value;
+            const phone = event.target.querySelector('input[type="tel"]').value;
             
-            // Close modal
-            closeAuthModal();
-            
-            // Update locked items
-            unlockItems();
-            
-            // Show success message
-            alert('Вход выполнен успешно! Теперь вам доступны все разделы отчета.');
-        }
-
-        // Unlock items after authentication
-        function unlockItems() {
-            // Update items 2, 3, 4, 5, 6 (indexes 2, 3, 4, 5, 6)
-            for (let i = 2; i <= 6; i++) {
-                const item = document.querySelectorAll('.accordion-item')[i];
-                const header = item.querySelector('.accordion-header');
+            if (email && phone) {
+                // Убираем блюр со всех блоков
+                document.querySelectorAll('.blurred-block').forEach(block => {
+                    block.classList.remove('blurred-block');
+                    const overlay = block.querySelector('.unlock-overlay');
+                    if (overlay) {
+                        overlay.remove();
+                    }
+                });
                 
-                // Remove locked class
-                header.classList.remove('locked');
-                
-                // Remove lock elements
-                const lockHint = header.querySelector('.lock-hint');
-                const unlockBtn = header.querySelector('.unlock-btn');
-                const lockIcon = header.querySelector('.lock-icon');
-                
-                if (lockHint) lockHint.remove();
-                if (unlockBtn) unlockBtn.remove();
-                if (lockIcon) lockIcon.remove();
-                
-                // Add chevron
-                const chevron = document.createElement('svg');
-                chevron.className = 'chevron';
-                chevron.id = `chevron-${i}`;
-                chevron.setAttribute('fill', 'none');
-                chevron.setAttribute('stroke', 'currentColor');
-                chevron.setAttribute('viewBox', '0 0 24 24');
-                chevron.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>';
-                
-                const accordionRight = header.querySelector('.accordion-right');
-                accordionRight.innerHTML = '';
-                accordionRight.appendChild(chevron);
-                
-                // Make clickable
-                header.onclick = () => toggleAccordion(i);
+                alert('✓ Спасибо за регистрацию! Все данные теперь доступны');
             }
         }
 
-        // Initialize - expand first item by default
-        window.addEventListener('DOMContentLoaded', () => {
-            toggleAccordion(0);
+        function buyFullReport() {
+            alert('Переход на страницу оплаты полного отчета...\n\nЗдесь будет интеграция с платежной системой.');
+        }
+
+        // Валидация VIN в реальном времени
+        document.getElementById('vinInput')?.addEventListener('input', function(e) {
+            this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
         });
     </script>
 </body>
